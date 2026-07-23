@@ -1,0 +1,88 @@
+.ProductCard {
+  background: var(--clr-surface);
+  border-radius: var(--radius);
+  padding: 28px 24px;
+  text-align: center;
+  border: 1px solid var(--clr-border);
+  box-shadow: 0 4px 20px var(--clr-shadow);
+  transition: transform var(--transition), box-shadow var(--transition);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.ProductCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px var(--clr-shadow-hover);
+  border-color: var(--clr-primary-light);
+}
+
+.ProductCard .emoji {
+  font-size: 3.5rem;
+  margin-bottom: 4px;
+  line-height: 1;
+}
+
+.ProductCard .title {
+  font-size: 1.25rem;
+  margin-bottom: 2px;
+}
+
+.ProductCard .price {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--clr-price);
+  margin-bottom: 8px;
+}
+
+.ProductCard .description {
+  font-size: 0.9rem;
+  color: var(--clr-text-muted);
+  line-height: 1.55;
+}
+.increase-button,
+.decrease-button,
+.reset {
+  margin-top: 15px;
+  margin-right: 10px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.increase-button {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.increase-button:hover {
+  background-color: #43a047;
+}
+
+.decrease-button {
+  background-color: #f44336;
+  color: white;
+}
+
+.decrease-button:hover {
+  background-color: #e53935;
+}
+
+.reset {
+  background-color: #2196F3;
+  color: white;
+}
+
+.reset:hover {
+  background-color: #1e88e5;
+}
+.total {
+  font-size: 18px;
+  font-weight: bold;
+  color: #2e7d32;
+  margin-bottom: 15px;
+}
